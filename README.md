@@ -1,2 +1,2 @@
 # love2d-multithreaded-midi-loader
-self-explanatory
+multi-threaded MIDI loader thats easy to interface with
